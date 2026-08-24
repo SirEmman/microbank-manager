@@ -1,0 +1,14 @@
+# Maven
+ target/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Fichiers locaux contenant des secrets
+persistence-local.xml
+.env
